@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>AdolHealth - Salud Reproductiva</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Header-->
+<header class="header">
+    <div class="brand">
+        <img src="Logo2.png" class="logo">
+        <h1>AdolHealth</h1>
+    </div>
+
+    <!-- BOTÓN HAMBURGUESA -->
+    <div class="hamburger" id="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <!-- MENÚ -->
+    <nav class="nav" id="menu">
+        <a href="#">Inicio</a>
+        <a href="#">Servicios</a>
+        <a href="#">Nosotros</a>
+        <a href="#">Contacto</a>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-img">
+        <img src="Logodesc2.png" alt="Salud adolescente" loading="lazy">
+    </div>
+
+    <div class="hero-text">
+<h2 class="reveal">Salud Reproductiva para Adolescentes</h2>
+        <p>Un espacio seguro, profesional y confidencial para cuidar tu bienestar.</p>
+      <a class="button"   href="conocer.html" >Conocer más </a>
+    </div>
+</section>
+
+<h3 class="lob">Registrate</h3>
+
+<!-- TARJETAS -->
+<section class="info-cards">
+    <div class="info hover-card">
+         <a href="pacientes.php">
+        <h3 class="reveal">Nuestros Pacientes</h3>
+        <p>Registrate para una consulta.</p>
+        </a>
+    </div>
+
+    <div class="info hover-card">
+              <a href="metodos.php">
+        <h3 class="reveal">Métodos Anticonceptivos</h3>
+        <p>Decisiones responsables y seguras.</p>
+        </a>
+    </div>
+
+    <div class="info hover-card">
+         <a href="medicos.php">
+        <h3 class="reveal">Nuestros Medicos</h3>
+        <p>Cuidando tu salud integral</p>
+        </a>
+    </div>
+
+    <div class="info hover-card">
+         <a href="historialandro.php">
+        <h3 class="reveal">Historial Andrológico</h3>
+        <p>Acompañamiento emocional.</p>
+        </a>
+    </div>
+
+    
+    <div class="info hover-card">
+         <a href="historialgineco.php">
+        <h3 class="reveal">Historial Ginecológico</h3>
+        <p>Acompañamiento emocional.</p>
+        </a> 
+    </div>
+
+
+    <div class="info hover-card">
+         <a href="auditoria.php">
+        <h3 class="reveal">Auditoria</h3>
+        <p>Registrate para una auditoria.</p>
+        </a>
+    </div>
+
+    <div class="info hover-card">
+              <a href="citas.php">
+        <h3 class="reveal">Citas</h3>
+        <p>Ingresa tu nueva cita.</p>
+        </a>
+    </div>
+
+    <div class="info hover-card">
+         <a href="consultas.php">
+        <h3 class="reveal">Consultas</h3>
+        <p>Cuida tus Consultas</p>
+        </a>
+    </div>
+
+    <div class="info hover-card">
+         <a href="documentos_paciente.php">
+        <h3 class="reveal">Documentos Pacientes</h3>
+        <p>Ingresa tus documentos.</p>
+        </a>
+    </div>
+
+    
+    <div class="info hover-card">
+         <a href="historialclinic.php">
+        <h3 class="reveal">Historial Clinico</h3>
+        <p>Revisa tu historial.</p>
+        </a> 
+    </div>
+    
+    <div class="info hover-card">
+         <a href="vacunas.php">
+        <h3 class="reveal">Vacunas</h3>
+        <p>Revisa tus vacunas.</p>
+        </a> 
+    </div>
+
+</section>
+
+<!-- SOBRE NOSOTROS -->
+<section class="about">
+    <div class="about-img">
+        <img src="edi.jpg"  class="reveal reveal-left" alt="Hospital" loading="lazy">
+    </div>
+
+    <div class="about-text">
+        <h2 class="reveal reveal-left">¿Quiénes somos?</h2>
+        <p class="reveal reveal-left">
+            AdolHealth es un hospital especializado en la salud reproductiva de las y los
+            adolescentes. Brindamos atención profesional, confidencial y de calidad.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="servicios">
+    <h2 class="reveal">Nuestros Servicios</h2>
+
+    <div class="servicios-grid">
+
+        <div class="servicio hover-card">
+            <img src="doc1.jpg" loading="lazy">
+            <h3 class="reveal"> Consultas Médicas</h3>
+            <p>Atención especializada para adolescentes.</p>
+        </div>
+
+        <div class="servicio hover-card">
+            <img src="doc2.jpg" loading="lazy">
+            <h3 class="reveal">Educación Sexual</h3>
+            <p>Pláticas, talleres y orientación.</p>
+        </div>
+
+        <div class="servicio hover-card">
+            <img src="doc3.jpg" loading="lazy">
+            <h3 class="reveal">Prevención</h3>
+            <p>Prevención de embarazos y enfermedades.</p>
+        </div>
+
+        <div class="servicio hover-card">
+            <img src="doc4.jpg" loading="lazy">
+            <h3 class="reveal">Atención Psicológica</h3>
+            <p>Salud mental y emocional.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 AdolHealth | Salud Reproductiva para Adolescentes</p>
+</footer>
+
+
+
+
+<script>
+const hamburger = document.getElementById("hamburger");
+const menu = document.getElementById("menu");
+
+hamburger.addEventListener("click", () => {
+    menu.classList.toggle("active");
+});
+</script>
+
+
+
+
+<script>
+const reveals = document.querySelectorAll(".reveal");
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+        }
+    });
+});
+
+reveals.forEach(reveal => {
+    observer.observe(reveal);
+});
+</script>
+
+
+
+
+
+
+
+</body>
+</html>

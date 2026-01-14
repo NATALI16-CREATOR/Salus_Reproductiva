@@ -1,0 +1,73 @@
+/* Fondo suave */
+.roles-bg {
+    background-color: #e4f5f3;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Tarjeta central */
+.roles-card {
+    background: white;
+    border-radius: 25px;
+    width: 430px;
+}
+
+/* Título estilo AdolHealth */
+.roles-title {
+    font-size: 32px;
+    color: #2e9d8c;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 430px;
+}
+
+.login-card {
+    background: #fff;
+    padding: 40px 32px;
+    border-radius: 22px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    text-align: center;
+}
+
+
+/* Inputs */
+.input-rounded {
+    border-radius: 20px;
+    padding: 12px 15px;
+    border: 1px solid #d7e2e1;
+}
+
+.input-rounded:focus {
+    border-color: #41b3a3 !important;
+    box-shadow: 0 0 0 3px rgba(65, 179, 163, 0.25) !important;
+}
+
+/* Botón guardar */
+.roles-btn {
+    background-color: #41b3a3;
+    color: white;
+    border-radius: 30px;
+    padding: 12px;
+    font-weight: bold;
+    border: none;
+}
+
+.roles-btn:hover {
+    background-color: #379e91;
+}
+
+/* Botón regresar */
+.roles-btn-sec {
+    background-color: #6ccac3;
+    color: white;
+    border-radius: 30px;
+    padding: 12px;
+    font-weight: bold;
+}
+
+.roles-btn-sec:hover {
+    background-color: #5bb6af;
+}
+
+

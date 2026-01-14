@@ -1,0 +1,44 @@
+/* Fondo igual que tu login */
+.login-bg {
+    background-color: #e4f5f3;
+}
+
+/* Tarjeta centrada blanca redondeada */
+.login-card {
+    background: white;
+    margin-top: 25%;
+    border-radius: 25px;
+    width: 520px;
+}
+
+/* Tipografía similar al diseño */
+.login-title {
+    font-family: 'Poppins', sans-serif;
+    color: #2e9d8c;
+    font-size: 32px;
+}
+
+/* Inputs redondeados */
+.input-rounded {
+    border-radius: 50px;
+    padding: 10px 15px;
+}
+
+/* Botón verde menta */
+.login-btn {
+    background-color: #41b3a3;
+    color: white;
+    border-radius: 30px;
+    padding: 12px;
+    font-weight: bold;
+    border: none;
+}
+
+/* Botón secundario */
+.register-btn {
+    background-color: #6ccac3;
+    color:0 6px 18px rgba(75, 183, 167, 0.35);
+    border-radius: 30px;
+    padding: 12px;
+    font-weight: bold;
+}
